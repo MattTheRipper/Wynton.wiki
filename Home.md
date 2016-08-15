@@ -6,4 +6,4 @@ The application was written in Node.js and uses a MySQL database.  More informat
 
 ## Contents:
 * Install
-* 
+* [Database Setup](https://github.com/MattTheRipper/Wynton/wiki/Database-Setup)
