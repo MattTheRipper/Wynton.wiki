@@ -5,5 +5,5 @@ Wynton is a king-of-the-hill style vulnerable web application.  Unlike normal CT
 The application was written in Node.js and uses a MySQL database.  More information is coming soon!
 
 ## Contents:
-* Install
+* [Install](https://github.com/MattTheRipper/Wynton/wiki/Install)
 * [Database Setup](https://github.com/MattTheRipper/Wynton/wiki/Database-Setup)
